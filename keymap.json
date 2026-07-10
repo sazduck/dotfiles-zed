@@ -6,12 +6,6 @@
 // To see the default key bindings run `zed: open default keymap`
 // from the command palette.
 [
-  {
-    "context": "CommandPalette",
-    "bindings": {
-      "ctrl-[": "command_palette::Toggle",
-    },
-  },
   // {
   //   "context": "Editor && edit_prediction)",
   //   "bindings": {
@@ -28,6 +22,12 @@
     "context": "Editor && in_snippet && has_next_tabstop",
     "bindings": {
       "tab": "editor::NextSnippetTabstop",
+    },
+  },
+  {
+    "context": "Editor && in_snippet && has_next_tabstop",
+    "bindings": {
+      "shift-tab": "editor::PreviousSnippetTabstop",
     },
   },
   {

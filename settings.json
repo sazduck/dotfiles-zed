@@ -7,7 +7,11 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
-  "disable_ai": true,
+  // "disable_ai": true,
+  "proxy": "",
+  "status_bar": {
+    "line_endings_button": true,
+  },
   "cli_default_open_behavior": "existing_window",
   "edit_predictions": {
     "provider": "zed",
@@ -76,7 +80,7 @@
   "calls": {
     "mute_on_join": true,
   },
-  "use_system_path_prompts": false,
+  "use_system_path_prompts": true,
   "project_panel": {
     "dock": "left",
     "indent_size": 20.0,
