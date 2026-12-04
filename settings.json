@@ -25,7 +25,9 @@
     },
   },
   "agent": {
-    "sidebar_side": "right",
+    "threads_sidebar": {
+      "position": "right"
+    },
     "dock": "right",
     "favorite_models": [],
     "model_parameters": [],
@@ -132,6 +134,18 @@
         },
       },
     },
+    "powershell-es":{
+      "settings":{
+          "powershell":{
+            "codeFormatting":{
+                "openBraceOnSameLine":true,
+                "addWhitespaceAroundPipe":true,
+                "trimWhitespaceAroundPipe":true,
+                "ignoreOneLineBlock":true
+            }
+          }
+      }
+    }
   },
   "git_panel": {
     "dock": "left",
