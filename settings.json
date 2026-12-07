@@ -151,7 +151,7 @@
     "dock": "left",
   },
   "icon_theme": {
-    "mode": "light",
+    "mode": "system",
     "light": "Catppuccin Latte",
     "dark": "Catppuccin Mocha",
   },
