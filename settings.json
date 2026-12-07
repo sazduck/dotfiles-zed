@@ -8,6 +8,9 @@
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
   // "disable_ai": true,
+  "minimap": {
+    "show": "auto"
+  },
   "proxy": "",
   "status_bar": {
     "line_endings_button": true,
