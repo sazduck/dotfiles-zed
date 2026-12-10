@@ -54,7 +54,7 @@
   "semantic_tokens": "combined",
   "show_wrap_guides": true,
   "hover_popover_delay": 100,
-  "scroll_beyond_last_line": "off",
+  "scroll_beyond_last_line": "vertical_scroll_margin",
   "which_key": {
     "delay_ms": 200,
     "enabled": true,
