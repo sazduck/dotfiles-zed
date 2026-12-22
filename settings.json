@@ -14,7 +14,6 @@
   "minimap": {
     "show": "auto"
   },
-  "proxy": "",
   "status_bar": {
     "line_endings_button": true,
   },
@@ -24,12 +23,6 @@
     "mode": "eager",
   },
   "diff_view_style": "split",
-  "agent_servers": {
-    "your_agent": {
-      "type": "custom",
-      "command": "path_to_executable",
-    },
-  },
   "agent": {
     "threads_sidebar": {
       "position": "right"
@@ -50,7 +43,7 @@
     "light": "Catppuccin Latte",
     "dark": "Catppuccin Mocha",
   },
-  "soft_wrap": "prefer_line",
+  "soft_wrap": "none",
   "document_folding_ranges": "on",
   "colorize_brackets": true,
   "preferred_line_length": 80,
@@ -117,8 +110,6 @@
       ],
     },
     "JavaScript": {
-      "tab_size": 2,
-      // "inlay_hints": { "enabled": true },
     },
     "Rust": {
       "inlay_hints": {
