@@ -37,7 +37,6 @@
     },
   },
   {
-    "context": "Editor",
     "bindings": {
       "ctrl-alt-z": "workspace::ToggleVimMode",
     },
