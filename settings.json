@@ -8,12 +8,11 @@
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
   // "disable_ai": true,
+  "redact_private_values": true,
   "cursor_animation": {
     "enabled": true
   },
-  "minimap": {
-    "show": "auto"
-  },
+
   "status_bar": {
     "line_endings_button": true,
   },
@@ -52,7 +51,7 @@
   "hover_popover_delay": 100,
   "scroll_beyond_last_line": "vertical_scroll_margin",
   "which_key": {
-    "delay_ms": 200,
+    "delay_ms": 100,
     "enabled": true,
   },
   "diagnostics": {
@@ -67,13 +66,13 @@
     "dock": "left",
   },
   "debugger": {
-    "dock": "left",
+    "dock": "bottom",
   },
   "preview_tabs": {
     "enable_preview_from_file_finder": true,
   },
   "tabs": {
-    "show_diagnostics": "errors",
+    "show_diagnostics": "all",
     "close_position": "left",
     "file_icons": true,
     "git_status": true,
